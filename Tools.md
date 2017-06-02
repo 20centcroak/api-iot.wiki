@@ -11,9 +11,15 @@ Consider these tools for an efficient work with this REST API developped with PH
 * install composer https://getcomposer.org/
 * add composer to your path
 * install git https://git-scm.com/
+* add git to your path
 * install visual studio code https://code.visualstudio.com/
 
-Cloning the project will add all the required files to compile and run the API. But first Composer has to install all needed packages. In Visual Studio Code, open a terminal in the directory where the composer.json filt is and install the dependencies via the following command line:
+Cloning the project will add all the required files to compile and run the API. 
+To clone, copy the url of the project thanks to the "clone" button of github and then open a terminal where you want the project to be copied and enter the following command line:
+
+`git clone [url]`
+
+Composer has to install all needed packages. In Visual Studio Code, open a terminal in the directory where the composer.json file is and install the dependencies via the following command line:
 `composer install`
 
 Once done, you can simulate a web server thanks to php. To do so, with visual studio code, open a terminal in the web directory of the project via the following command line:
