@@ -29,6 +29,7 @@ Here is an example of request done with ARC:
 ![ARC example](https://cloud.githubusercontent.com/assets/23664172/26727626/cdae0f4c-47a7-11e7-8528-6f99efd961ae.png)
 
 And here is the same example with curl:
-curl -v -H "Content-Type: application/json" -X PUT -d "{\"value\":28.5,\"type\":\"temperature\",\"unit\":\"K\"}" http://localhost:8080/devices/0000
+
+`curl -v -H "Content-Type: application/json" -X PUT -d "{\"value\":28.5,\"type\":\"temperature\",\"unit\":\"K\"}" http://localhost:8080/devices/0000`
 
 You can see the result in the sqlite database. sqlite db is created in the "db" diretcory with the name iotDB.sqlite. You can open this file with the sqlite manager and see the records in the measure table.
