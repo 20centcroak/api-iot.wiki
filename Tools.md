@@ -4,8 +4,10 @@ Consider these tools for an efficient work with this REST API developped with PH
 * install the lattest version of php http://php.net/
 * add php to your [path](https://stackoverflow.com/questions/9546324/adding-directory-to-path-environment-variable-in-windows)
 * update the php.ini file by uncommenting the following lines:
-**`extension=php_openssl.dll`
-**`extension=php_pdo_sqlite.dll`
+
+ `extension=php_openssl.dll`
+
+ `extension=php_pdo_sqlite.dll`
 * install composer https://getcomposer.org/
 * add composer to your path
 * install git https://git-scm.com/
