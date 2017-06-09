@@ -24,6 +24,7 @@ Consider these tools for an efficient work with this REST API developped with PH
 `git clone [url]`
 
 * The standard git protocol is `pull` to get the latest content from the repository, `commit` to add comments to the set of modifications you want to publish and then `push` to update the repository with the modifications you brought to the sources.
+* The .gitignore file at the top level in the repository allows ignoring some files or folders when commiting changes. 
 
 # Install the lattest version of PHP 
 * http://php.net/
