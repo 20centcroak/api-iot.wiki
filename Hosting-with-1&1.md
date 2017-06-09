@@ -1,6 +1,6 @@
 # Hosting with 1&1
 1&1 is a hosting company offering low cost but full service solutions. To make your project available on the web, it is possible to buy a basic pakage from this company and to install you app on its server. 
-The fastest way to do so is to use git (see [tools](https://github.com/20centcroak/api-iot/wiki/Tools)for more details) to make a copy of your repository on this server. Using branches will allow the code modification without impact on your web version which should always be from a stable release.
+The fastest way to do so is to use git (see [tools](https://github.com/20centcroak/api-iot/wiki/Tools) for more details) to make a copy of your repository on this server. Using branches will allow the code modification without impact on your web version which should always be from a stable release.
 
 1&1 gives availability of a ssh connection to your domain with all the necessary tools to manage development and production tools. To connect via ssh you can use different ssh clients like putty or mobaWterm
 
