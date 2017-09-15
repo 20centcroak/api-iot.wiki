@@ -5,7 +5,7 @@ With Composer, it is possible to define a package that will be called as a depen
 * Then think connection (interface) between independent features
 * It will defines elementary packages that could be assemble together thanks to Composer to form a wider application
 
-For each elementary feature, we will define a package using Composer. We just have to create or edit the composer.json file and to define the name of the package and its dependencies. For example 👍 
+For each elementary feature, we will define a package using Composer. We just have to create or edit the composer.json file and to define the name of the package and its dependencies. For example:
 
 `{
     "name": "croak-iot/croak-iot",
@@ -16,6 +16,8 @@ For each elementary feature, we will define a package using Composer. We just ha
 }`
 
 That's all...
+
+Note that if no repository is specified as in the example above, then the default repository (https://packagist.org/) will be used. In this example, monolog and slim will be installed from Packagist.
 
 If we want to reuse this package, one simple solution is to make a release of the project on Github. Creating a project in Github is well described in this [guide](https://guides.github.com/activities/hello-world/).
 We commit the whole project with the composer.json file on github and we create a release of the project on Github with a specific tag, for example `1.0`
