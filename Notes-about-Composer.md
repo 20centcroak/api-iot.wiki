@@ -15,9 +15,14 @@ For each elementary feature, we will define a package using Composer. We just ha
     }
 }`
 
-That's all...
-
 Note that if no repository is specified as in the example above, then the default repository (https://packagist.org/) will be used. In this example, monolog and slim will be installed from Packagist.
+
+The source code should be version controlled in a repository like github with the composer.json file inside
+
+To make this package available in Packagist, it is necessary to submit this repository to Packagist. (see https://getcomposer.org/doc/02-libraries.md)
+
+Once done, this package is now available in giving its name in the "require" field of a composer.json file
+
 
 If we want to reuse this package, one simple solution is to make a release of the project on Github. Creating a project in Github is well described in this [guide](https://guides.github.com/activities/hello-world/).
 We commit the whole project with the composer.json file on github and we create a release of the project on Github with a specific tag, for example `1.0`
