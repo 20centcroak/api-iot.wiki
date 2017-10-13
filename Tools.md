@@ -47,7 +47,7 @@ Consider these tools for an efficient work with this REST API developped with PH
 It is also possible to test the api thanks to these usefull tools:
 
 # Curl or ARC or httpRequester
-* curl: https://curl.haxx.se/ or ARC ([plugin](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo )for chrome) or httpRequester (https://addons.mozilla.org/fr/firefox/addon/httprequester/) for firefox
+* curl: https://curl.haxx.se/ or ARC ([plugin](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo) for chrome) or httpRequester ([plugin](https://addons.mozilla.org/fr/firefox/addon/httprequester/) for firefox)
 * Here is an example of request done with ARC:
 ![ARC example](https://cloud.githubusercontent.com/assets/23664172/26727626/cdae0f4c-47a7-11e7-8528-6f99efd961ae.png)
 * And here is the same example with curl:
