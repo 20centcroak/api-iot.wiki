@@ -41,7 +41,6 @@ Consider these tools for an efficient work with this REST API developped with PH
 
 # Install COMPOSER 
 * https://getcomposer.org/
-* add composer to your path
 * Composer has to install all needed packages. In Visual Studio Code, open a terminal in the directory where the composer.json file is and install the dependencies via the following command line:
 `composer install`
 
