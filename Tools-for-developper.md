@@ -10,6 +10,7 @@ Consider these tools for an efficient work with this REST API developped with PH
 * https://git-scm.com/
 * add git to your [path](https://stackoverflow.com/questions/9546324/adding-directory-to-path-environment-variable-in-windows)
 * configure thanks to the command line `git config --global --edit`. This opens a text editor like [vi](https://www.cs.colostate.edu/helpdocs/vi.html). Basically, you edit text thanks to the `"i"` command. You leave the edition thanks to `"esc"` and you save and quit the editor thanks to `"wq"`
+* you should enter you mail and name if you want to commit on github for example
 
 # VSC & git combination
 * with VSC, you can manage the git working copy and commits: 
