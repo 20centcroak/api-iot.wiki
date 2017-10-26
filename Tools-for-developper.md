@@ -6,6 +6,8 @@ Consider these tools for an efficient work with this REST API developped with PH
 # Install visual studio code (VSC) 
 * https://code.visualstudio.com/
 
+(!) Note that each time you add a program to your path (see below), it is necessary to restart VSC to use these programs in VSC
+
 # Install GIT
 * https://git-scm.com/
 * add git to your [path](https://stackoverflow.com/questions/9546324/adding-directory-to-path-environment-variable-in-windows)
